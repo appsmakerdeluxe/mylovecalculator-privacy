@@ -5,4 +5,4 @@ repository `appsmakerdeluxe/mylovecalculator-privacy`. It intentionally contains
 no application source code, analytics, cookies, external fonts, or build
 dependencies.
 
-Planned public URL: <https://appsmakerdeluxe.github.io/mylovecalculator-privacy/>
+Public URL: <https://appsmakerdeluxe.github.io/mylovecalculator-privacy/>
